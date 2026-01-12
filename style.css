@@ -1,0 +1,44 @@
+ * {
+     box-sizing: border-box;
+ }
+
+ body {
+     margin-bottom: 500px;
+ }
+
+ .container {
+     display: flex;
+     border: 2px solid #ccc;
+     background-color: white;
+ }
+
+ .container {
+     gap: 5px;
+     margin-bottom: 30px;
+     padding: 3px;
+     width: 500px;
+ }
+
+ .container>.box {
+     flex-grow: 1;
+ }
+
+ .box {
+     background-color: #6495ED;
+     padding: 0;
+     color: black;
+     text-align: left;
+     font-size: 30px;
+     font-weight: bold;
+     height: 80px;
+     border: 2px solid white;
+ }
+
+ .question2>.container>.box:nth-child(1) {
+     flex-grow: 1;
+ }
+
+ .question2>.container>.box:nth-child(2),
+ .question2>.container>.box:nth-child(3) {
+     flex-grow: 2;
+ }
